@@ -40,23 +40,23 @@
 <!-- ========palyer One Number Input Start=========== -->
 
 
-<div class="game-container" id="playerOneNumber">
+<div class="game-container" id="playerOneNumber" hidden>
     <h1 class="heading" id="palyerOneNumberHeading">
          Play - 1</h1>
     <form >
     <input 
-    id="playerOneInput"
+    id="playerOneNumberInput"
     class="gameInput"
     type="text"
     placeholder="Give a number.."  >
 
     </form>
 
-    <button id="playerOneBtm" class="gameBtn">
+    <button id="playerOneNumberBtn" class="gameBtn">
         Let's Play
 
     </button>
-    <h2 id="playerOneError" class="errorMsg">
+    <h2 id="playerOneNumberError" class="errorMsg" hidden>
       Please give a number
     </h2>
 </div>
@@ -69,14 +69,14 @@
 <!-- ========palyer Two Name Input Start=========== -->
 
 
-<div class="game-container" id="playerTwoName">
+<div class="game-container" id="playerTwoName" hidden>
     <h1 class="heading" id=palyerTwoNameHeading> Wanna play Game?</h1>
     <form action="">
     <input 
     id="playerTwoInput"
     class="gameInput"
     type="text"
-    placeholder="What is your name? (Player-1)"  >
+    placeholder="What is your name? (Player-2)"  >
 
     </form>
 
@@ -98,7 +98,7 @@
 
 
 
-<div class="game-container" id="playerTwoNumber">
+<div class="game-container" id="playerTwoNumber" hidden>
     <h1 class="heading" id="palyerTwoNumberHeading">
          Play - 2</h1>
     <form >
@@ -114,7 +114,7 @@
         Let's Play
 
     </button>
-    <h2 id="playerTwoError" class="errorMsg">
+    <h2 id="playerTwoError" class="errorMsg" hidden>
       Please give a number
     </h2>
 </div>
@@ -127,7 +127,7 @@
 
 
 <!-- ======Result st===== -->
- <div class="game-container"id="result">
+ <div class="game-container"id="result" hidden>
     <h1 class="heading" id="resultText">
         You Are Win
     </h1>
